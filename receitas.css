@@ -1,0 +1,139 @@
+/* _______________________________________________________ */
+/* Receitas */
+
+.receitas {
+    display: flex;
+    flex-direction: column;
+    max-width: 1120px;
+    padding: 3rem 2rem;
+    margin: auto;
+    padding-top: 10px;
+}
+
+.receitas-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.receitas-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+}
+
+/* Usado na palavra (Em alta) em receitas */
+.amarelo {
+    color: #e7a88e;
+}
+
+article {
+    column-count: 2;
+}
+
+.card {
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: -3rem;
+}
+
+.card-2 {
+    background: #241a1c; /* Cor de fundo do elemento */
+    padding: 2rem; /* Preenchimento interno de 2 vezes o tamanho da unidade 'rem' */
+    border-radius: 0.5rem; /* Borda arredondada com raio de 0.5 vezes o tamanho da unidade 'rem' */
+    display: flex; /* Define o elemento como um container flexível */
+    flex-direction: column; /* Organiza os elementos filhos em uma coluna */
+    gap: 2rem; /* Define o espaçamento entre os elementos filhos como 2 vezes o tamanho da unidade 'rem' */
+    flex-basis: 29rem; /* Define o tamanho inicial flexível do elemento como 29 vezes o tamanho da unidade 'rem' */
+    margin-top: 2rem; /* Adiciona um espaçamento de margem superior de 2 vezes o tamanho da unidade 'rem' ao elemento */
+}
+
+.card-3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.legend {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.cappucino {
+    color: #fff2e7;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.avaliacao {
+    color: #756a67;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.descricao {
+    color: #c7bab3;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.author > img {
+    border-radius: 20rem;
+    width: 1.5rem;
+}
+
+.ignacio {
+    color: #c7bab3;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* _________________________________________ */
+/* Footer */
+
+footer {
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    background: #23181A;
+}
+
+.footer-container {
+    color: #fff2e7;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.footer-content {
+    color: rgba (255, 242, 231, 0.50);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* __________________________________________ */
+/* Responsividade (Telas menores que 768px) */
+
+@media screen and (max-width: 768px) {
+
+
+    /* Receitas */
+
+    article {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 20px; /* Adiciona um espaçamento inferior entre os cards */
+    }
+
+    
+}
